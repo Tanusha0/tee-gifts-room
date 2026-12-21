@@ -73,8 +73,6 @@ footer{background:var(--ink);color:var(--on);padding:40px 0;text-align:center}fo
 <section class="hero" id="home"><div class="wrap"><div><h1>Hand-poured light, made to be gifted.</h1><p class="lead">Small-batch soy wax candles in sculpted flowers, whipped jars and festive urlis, scented and coloured just for you.</p>
 <div class="cta"><a class="btn" href="#shop">Shop Now</a><a class="btn wa" href="https://wa.me/918957426573?text=Hi%20TEE%20Gifts%20Room%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a></div></div>
 <div class="ph logo"><img src="" data-logo alt="TEE Gifts Room logo"></div></div></section>
-<section style="padding-top:0"><div class="wrap"><h2>Bestsellers</h2><div class="row" id="best"></div></div></section>
-<section class="season"><div class="wrap"><h2>The Christmas &amp; New Year edit</h2><p class="muted" style="max-width:56ch">Gingerbread jars, whipped-cream wax and sculpted snowflakes, ready for tables, stockings and secret Santas.</p><div class="row" id="seas"></div><p><a class="btn ghost sm" href="#shop" data-jump="x">See the full collection</a></p></div></section>
 <section id="shop"><div class="wrap"><h2>Shop the collections</h2>
 <div class="tabs" id="tabs"></div>
 <div class="filters"><select id="fs" aria-label="Scent family"><option value="">All scent families</option><option value="f">Floral</option><option value="w">Woody</option><option value="g">Gourmand</option><option value="c">Fresh / citrus</option></select>
@@ -82,6 +80,8 @@ footer{background:var(--ink);color:var(--on);padding:40px 0;text-align:center}fo
 <select id="fm" aria-label="Mood or room"><option value="">Any mood / room</option></select>
 <select id="fp" aria-label="Price"><option value="">Any price</option><option value="a">Up to ₹300</option><option value="b">₹301 to ₹600</option><option value="c">Above ₹600</option></select></div>
 <p class="muted" id="count"></p><div class="grid" id="grid"></div></div></section>
+<section style="padding-top:0"><div class="wrap"><h2>Bestsellers</h2><div class="row" id="best"></div></div></section>
+<section class="season"><div class="wrap"><h2>The Christmas &amp; New Year edit</h2><p class="muted" style="max-width:56ch">Gingerbread jars, whipped-cream wax and sculpted snowflakes, ready for tables, stockings and secret Santas.</p><div class="row" id="seas"></div><p><a class="btn ghost sm" href="#shop" data-jump="x">See the full collection</a></p></div></section>
 <section class="season" id="gifting"><div class="wrap"><h2>Gifting, bulk &amp; seasonal</h2>
 <div class="two"><div class="pad"><h3>Festive drops</h3><p>Diwali urlis, Christmas &amp; New Year jars and Valentine’s hearts arrive each season in limited batches.</p><p><a class="btn ghost sm" href="#shop" data-jump="d">Diwali</a> <a class="btn ghost sm" href="#shop" data-jump="x">Christmas</a> <a class="btn ghost sm" href="#shop" data-jump="v">Valentine’s</a></p></div>
 <div class="pad"><h3>Gift hampers</h3><p>Pick a few candles, choose a scent story and add a note. We wrap and ribbon every hamper by hand.</p><ul><li>Minimum 1 hamper, 2 to 5 candles each</li><li>Lead time: 3 to 5 days</li></ul></div>
@@ -93,7 +93,7 @@ footer{background:var(--ink);color:var(--on);padding:40px 0;text-align:center}fo
 <h2 style="margin-top:56px">Candle care</h2><div class="two"><div class="pad"><h3>First burn</h3><p>Let the wax melt fully across the top, the full melt pool, so it does not tunnel.</p></div><div class="pad"><h3>Wick care</h3><p>Trim the wick before every burn for a steady flame and less soot.</p></div><div class="pad"><h3>Burn time</h3><p>Burn for a maximum of 4 hours at a time, then let it cool.</p></div><div class="pad"><h3>Safe use</h3><ul><li>Burn on a heat-resistant surface</li><li>Never leave unattended</li><li>Keep away from direct sunlight to protect colour</li></ul></div></div></div></section>
 <section class="season" id="contact"><div class="wrap"><h2>Contact, shipping &amp; policies</h2>
 <div class="two"><div class="pad"><h3>How to order</h3><ol><li>Add candles to your Order Bag with your scent and colour.</li><li>Tap “Send order on WhatsApp”, or message us on Instagram.</li><li>We confirm availability, total and payment details.</li><li>We pour, pack and dispatch.</li></ol><p><a class="btn wa sm" href="https://wa.me/918957426573" target="_blank" rel="noopener">WhatsApp +91 8957426573</a> <a class="btn ghost sm" href="https://instagram.com/tee.gifts.room" target="_blank" rel="noopener">@tee.gifts.room</a></p></div>
-<div class="pad"><h3>Shipping</h3><ul><li>Free shipping on orders above ₹1,500</li><li>Shipping charges are applicable on all other orders</li><li>Ready items dispatch in 2 to 4 days, custom pours in 5 to 7 days</li><li>Delivery usually takes 3 to 7 days after dispatch</li></ul></div></div>
+<div class="pad"><h3>Shipping</h3><ul><li>Shipping charges will be confirmed on WhatsApp</li><li>Ready items dispatch in 2 to 4 days, custom pours in 5 to 7 days</li><li>Delivery usually takes 3 to 7 days after dispatch</li></ul></div></div>
 <div style="margin-top:22px"><details open><summary>Hand-poured variations</summary><p>Each candle is hand-poured, so slight variations in colour and finish may occur.</p></details>
 <details><summary>Custom orders</summary><p>Custom colour and fragrance orders are non-refundable and non-exchangeable.</p></details>
 <details><summary>Breakage &amp; heat handling</summary><p>We pack carefully. If an item arrives broken, send an unboxing video within 24 hours so we can replace it. Candles can soften in heat, so please store in a cool place and keep away from direct sunlight.</p></details>
@@ -114,7 +114,7 @@ const FR={Orange:["c","Sweet orange zest","Neroli and marigold","Amber and soft 
 const COL=[["Ivory","#f3ead7"],["Butter Yellow","#f2d36b"],["Blush Pink","#f2a6b6"],["Hot Pink","#e0457b"],["Lavender","#b9a0d9"],["Coral","#f08a6c"],["Terracotta","#c0663d"],["Sage","#a9bd9a"],["Red","#b3262e"],["Espresso","#5a3a29"]];
 const CS={s:["Single colour",1],d:["Dual colour",2],m:["Multi colour",3],o:["Ombre gradient",2]};
 const BT=[["Approx. 5 to 8 hrs","~40 g, about 6 cm wide"],["Approx. 12 to 18 hrs","~90 g, about 8 cm wide"],["Approx. 25 to 30 hrs","~180 g, jar about 8 cm tall"],["Approx. 40 to 50 hrs","~300 g, wide multi-wick"]];
-const CN={d:"Diwali Collection",x:"Christmas and New Year Collection",v:"Valentine’s Collection",a:"All Candles"};
+const CN={a:"All Candles",d:"Diwali Collection",x:"Christmas and New Year Collection",v:"Valentine’s Collection"};
 const MO=["Living room","Bedroom","Festive decor","Gifting","Desk and study"];
 // id,name,collection,price,was,format,signature scent,mood,wax,colour style,photos,tier,description
 const P=[
@@ -150,7 +150,7 @@ const price=p=>p.p?`<span class="price">${R(p.p)}${p.w?`<s>${R(p.w)}</s>`:""}</s
 const card=p=>`<article class="card"><img class="im" loading="lazy" src="${IMG[p.im[0]]}" alt="${full(p)}" data-q="${p.id}"><div class="bd"><h3>${p.n}</h3>${price(p)}<span class="tag">${p.wx=="g"?"Soy + gel wax":"AA+ soy wax"}</span><div class="acts"><button class="btn sm" data-q="${p.id}">Customise</button></div></div></article>`;
 $("#best").innerHTML=BEST.map(i=>card(P.find(p=>p.id===i))).join("");$("#seas").innerHTML=SEAS.map(card).join("");
 $("#fm").innerHTML+=MO.map(m=>`<option>${m}</option>`).join("");
-let F={c:"d"};
+let F={c:"a"};
 $("#tabs").innerHTML=Object.entries(CN).map(([k,v])=>`<button class="tab" data-c="${k}">${v}</button>`).join("");
 function shop(){document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-pressed",t.dataset.c===F.c));
 const s=$("#fs").value,f=$("#ff").value,m=$("#fm").value,pr=$("#fp").value;
@@ -171,7 +171,7 @@ const tot=bag.reduce((a,b)=>a+lineTotal(b),0),req=bag.some(b=>!P.find(x=>x.id===
 $("#tot").textContent=R(tot)+(req?" + price-on-request items":"");
 let m=["Hi TEE Gifts Room! I’d like to order:",""];
 bag.forEach((b,i)=>{const p=P.find(x=>x.id===b.id);m.push(`${i+1}. ${full(p)} x${b.q}${p.set?" ("+(b.o==="set"?"set of 3":"single pieces")+")":""}`,`   Fragrance: ${b.fr}`,`   Colour (${CS[p.cs][0]}): ${b.cl.join(", ")||"Your choice"}`,...(b.nt?[`   Note: ${b.nt}`]:[]),`   ${p.p?R(lineTotal(b)):"Price on request"}`)});
-m.push("",`Estimated total: ${R(tot)}${req?" + price-on-request items":""}`,(tot>=1500?"Free shipping applies.":"Shipping charges apply (free above ₹1,500)."));const hn=$("#hnote").value.trim();if(hn)m.push("","Hamper/gifting note: "+hn);
+m.push("",`Estimated total: ${R(tot)}${req?" + price-on-request items":""}`,"Shipping charges to be confirmed on WhatsApp.");const hn=$("#hnote").value.trim();if(hn)m.push("","Hamper/gifting note: "+hn);
 $("#send").href=bag.length?WA+encodeURIComponent(m.join("\n")):"#"}
 $("#hnote").oninput=bagUI;
 $("#items").onclick=e=>{const d=e.target.dataset;if(d.a!=null)bag[d.a].q++;if(d.m!=null&&--bag[d.m].q<1)bag.splice(d.m,1);if(d.r!=null)bag.splice(d.r,1);bagUI()};
